@@ -1,0 +1,84 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#header{
+   height: 14vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-weight: normal;
+    position: fixed;
+    color: rgb(39, 39, 84);
+}
+#header:hover{
+  color: rgb(33, 20, 64);
+}
+#fakeheader{
+    height: 14vh;
+    width: 100%;
+}
+#header img{
+  margin: 10px;
+  margin-left: 10px;
+}
+.texts:hover{
+  color: rgb(176, 99, 99);
+}
+#page3{
+    height: 100%;
+    width: 100%;
+    /* background-color: rgb(210, 239, 19); */
+}
+#title{
+    text-align: center;
+    padding-top: 110px ;
+}
+#table{
+  display: flex;
+  padding-top: 110px ;
+  padding-left: 20%;
+  padding-right: 20%;
+  justify-content: space-between;
+  font-weight: 200;
+
+}
+#page7{
+    height: 100%;
+    width: 100%;
+    /* background-color: rgb(239, 19, 206); */
+}
+#khotaheader{
+  height: 30%;
+  width: 100%;
+}
+#container{
+  height: 80%;
+  width: 100%;
+  background-color: rgb(1, 1, 44);
+  color: aliceblue;
+}
+#border{
+  display: flex;
+  justify-content: space-around;
+}
+#last{
+  display: flex;
+  justify-content: space-around;
+ padding-top: 350px;
+}
+#logo i{
+  padding: 10px 20px;
+  font-size: 17px;
+}
+#logo i:hover{
+  background-color:rgb(44, 44, 81) ;
+}

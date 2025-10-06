@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#header{
+   height: 14vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-weight: normal;
+    position: fixed;
+    color: rgb(39, 39, 84);
+}
+#header:hover{
+  color: rgb(33, 20, 64);
+}
+#fakeheader{
+    height: 14vh;
+    width: 100%;
+}
+#header img{
+  margin: 10px;
+  margin-left: 10px;
+}
+.texts:hover{
+  color: rgb(176, 99, 99);
+}
+#page5{
+    height: 100%;
+    width: 100%;
+    /* background-color: rgb(19, 239, 239); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#words{
+    padding-left: 100px;
+}
+#face{
+  padding-top: 200px;
+}
